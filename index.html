@@ -1,0 +1,257 @@
+<div class="vapp-wrap">
+  <div class="vapp-phone">
+    <div class="vapp-status">
+      <span>9:41</span>
+      <span>●●● 100%</span>
+    </div>
+
+    <div class="vapp-header">
+      <div class="vapp-brand">
+        <span class="vapp-play">▶</span>
+        <span class="vapp-name">VIDEO LIVE</span>
+      </div>
+      <div class="vapp-icons">⌕ ⦿</div>
+    </div>
+
+    <div class="vapp-video">
+      <div class="vapp-live">LIVE</div>
+      <div class="vapp-time"><span id="vappCount">3</span>초 후 이동</div>
+      <div class="vapp-video-title">2시 급등주<br>공개합니다</div>
+    </div>
+
+    <div class="vapp-body">
+      <h2 class="vapp-title">2시 급등주 공개합니다</h2>
+      <div class="vapp-meta">market-report.md · 방금 전 · 모바일 브리핑</div>
+
+      <p class="vapp-desc">
+        장중 수급과 흐름을 기준으로 빠르게 반응할 가능성이 높은 종목만 정리한 자료입니다.
+        입장 후 핵심 종목과 체크 포인트를 바로 확인할 수 있으며,
+        <strong>3초 후 채팅방으로 자동 이동</strong>합니다.
+      </p>
+
+      <div class="vapp-info">
+        <div class="vapp-box">
+          <div class="label">분류</div>
+          <div class="value">장중 급등주 체크</div>
+        </div>
+        <div class="vapp-box">
+          <div class="label">공개 시간</div>
+          <div class="value">오후 2시</div>
+        </div>
+        <div class="vapp-box">
+          <div class="label">확인 방식</div>
+          <div class="value">채팅방 즉시 확인</div>
+        </div>
+      </div>
+
+      <div class="vapp-note">
+        자동 이동이 되지 않으면 아래 버튼을 눌러 바로 입장해주세요.
+      </div>
+
+      <a href="https://t.me/+eWSwAylTNMI5MTg1" target="_blank" rel="noopener noreferrer" class="vapp-btn">
+        자료 확인하러 가기
+      </a>
+    </div>
+
+    <div class="vapp-bottom">
+      <span>홈</span>
+      <span>탐색</span>
+      <span class="active">실시간</span>
+      <span>보관함</span>
+    </div>
+  </div>
+</div>
+
+<style>
+  .vapp-wrap{
+    display:flex;
+    justify-content:center;
+    padding:30px 16px;
+    background:#0b0b0d;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",Arial,sans-serif;
+  }
+  .vapp-phone{
+    width:100%;
+    max-width:420px;
+    background:#111214;
+    border:1px solid #23252a;
+    border-radius:34px;
+    overflow:hidden;
+    box-shadow:0 20px 60px rgba(0,0,0,.45);
+    color:#fff;
+  }
+  .vapp-status{
+    display:flex;
+    justify-content:space-between;
+    padding:14px 18px 8px;
+    font-size:12px;
+    color:#d1d5db;
+  }
+  .vapp-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 18px 14px;
+  }
+  .vapp-brand{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-weight:800;
+  }
+  .vapp-play{
+    display:inline-flex;
+    width:26px;
+    height:18px;
+    align-items:center;
+    justify-content:center;
+    border-radius:6px;
+    background:#ff2d2d;
+    color:#fff;
+    font-size:12px;
+  }
+  .vapp-name{
+    font-size:18px;
+    letter-spacing:-.4px;
+  }
+  .vapp-icons{
+    font-size:18px;
+    color:#cbd5e1;
+  }
+  .vapp-video{
+    position:relative;
+    margin:0 14px;
+    min-height:230px;
+    border-radius:22px;
+    background:linear-gradient(135deg,#1f2937 0%,#111827 55%,#dc2626 100%);
+    padding:20px;
+    display:flex;
+    align-items:flex-end;
+    box-sizing:border-box;
+  }
+  .vapp-live{
+    position:absolute;
+    top:16px;
+    left:16px;
+    background:#ff0000;
+    color:#fff;
+    font-size:12px;
+    font-weight:800;
+    padding:6px 10px;
+    border-radius:8px;
+  }
+  .vapp-time{
+    position:absolute;
+    right:16px;
+    bottom:16px;
+    background:rgba(0,0,0,.8);
+    color:#fff;
+    font-size:12px;
+    font-weight:700;
+    padding:6px 9px;
+    border-radius:8px;
+  }
+  .vapp-video-title{
+    font-size:34px;
+    line-height:1.15;
+    font-weight:900;
+    letter-spacing:-1px;
+    color:#fff;
+  }
+  .vapp-body{
+    padding:18px 18px 22px;
+  }
+  .vapp-title{
+    margin:0 0 8px;
+    font-size:28px;
+    line-height:1.3;
+    font-weight:900;
+    letter-spacing:-.8px;
+    color:#fff;
+  }
+  .vapp-meta{
+    font-size:13px;
+    color:#9ca3af;
+    margin-bottom:14px;
+  }
+  .vapp-desc{
+    margin:0 0 18px;
+    font-size:15px;
+    line-height:1.72;
+    color:#e5e7eb;
+  }
+  .vapp-desc strong{
+    color:#ff6b6b;
+    font-weight:800;
+  }
+  .vapp-info{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:10px;
+    margin-bottom:16px;
+  }
+  .vapp-box{
+    background:#181a1f;
+    border:1px solid #2a2d34;
+    border-radius:14px;
+    padding:13px 14px;
+  }
+  .vapp-box .label{
+    font-size:12px;
+    color:#9ca3af;
+    margin-bottom:5px;
+  }
+  .vapp-box .value{
+    font-size:15px;
+    color:#fff;
+    font-weight:800;
+  }
+  .vapp-note{
+    background:#2a1616;
+    border:1px solid #5c2323;
+    color:#ffb4b4;
+    border-radius:12px;
+    padding:13px 14px;
+    font-size:14px;
+    line-height:1.6;
+    margin-bottom:16px;
+  }
+  .vapp-btn{
+    display:block;
+    text-align:center;
+    text-decoration:none;
+    background:#ff0000;
+    color:#fff;
+    font-size:15px;
+    font-weight:800;
+    padding:15px 18px;
+    border-radius:14px;
+  }
+  .vapp-bottom{
+    display:flex;
+    justify-content:space-around;
+    padding:14px 10px 18px;
+    border-top:1px solid #22252b;
+    font-size:13px;
+    color:#9ca3af;
+  }
+  .vapp-bottom .active{
+    color:#fff;
+    font-weight:800;
+  }
+</style>
+
+<script>
+  var count = 3;
+  var el = document.getElementById("vappCount");
+
+  var timer = setInterval(function(){
+    count--;
+    if (el && count >= 0) el.textContent = count;
+    if (count <= 0) clearInterval(timer);
+  }, 1000);
+
+  setTimeout(function(){
+    window.location.href = "https://t.me/+eWSwAylTNMI5MTg1";
+  }, 1500);
+</script>
